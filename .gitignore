@@ -1,0 +1,4 @@
+artifacts/
+kite_credentials.txt
+*.pyc
+__pycache__/
